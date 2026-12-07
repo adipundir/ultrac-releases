@@ -6,7 +6,9 @@ Download the latest Ultrac Desktop installer from [Releases](https://github.com/
 
 ## Install
 
-Requires an Apple Silicon Mac (M1 or later) running macOS 12 or later. Open the DMG, drag Ultrac to Applications, and launch it from Applications. Sign in with your Ultrac email code. Account access requirements apply.
+Requires an Apple Silicon Mac (M1 or later) running macOS 12 or later. Open the DMG, drag Ultrac to Applications, and launch it from Applications.
+
+Ultrac is invite only, so the app can be used only after an administrator approves your Ultrac account. To request access, sign in at [ultrac.io/request-access](https://ultrac.io/request-access) and send the access request form. We email you when your request is approved, waitlisted, or declined. After approval, sign in from the app through your browser or with an email code.
 
 ## Updates
 
